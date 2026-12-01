@@ -1,0 +1,602 @@
+{
+  "learn-001": {
+    "seconds": 20,
+    "voice": "Kyoko",
+    "hash": "04f208d0bc6ffa45d9f9cb0d09ac9945187c075da55af6375736a49c80e1590f",
+    "rate": 160
+  },
+  "learn-002": {
+    "seconds": 21,
+    "voice": "Kyoko",
+    "hash": "773e3756c7bf6948a8fa8ec6b791f214fe61abd9530ffe5729734f8cef731e9b",
+    "rate": 160
+  },
+  "learn-003": {
+    "seconds": 21,
+    "voice": "Kyoko",
+    "hash": "b57330e1c5bfb3968f82c86996bc4835c72adfca11be5b88f87d722e239c01cd",
+    "rate": 160
+  },
+  "learn-004": {
+    "seconds": 21,
+    "voice": "Kyoko",
+    "hash": "10cc735c4ea3da65abbb1c7b5834f2ca9838442221328d406f357c06bfc22d19",
+    "rate": 160
+  },
+  "learn-005": {
+    "seconds": 20,
+    "voice": "Kyoko",
+    "hash": "1f28735d8192d53e39c3f5c5331dbe7e1eea54aa307176df59c18df6398c1412",
+    "rate": 160
+  },
+  "learn-006": {
+    "seconds": 19,
+    "voice": "Kyoko",
+    "hash": "5efbaae14f71ace9c3b6bf2b40cf7afe286151b7242646cf6730dc815d4e728e",
+    "rate": 160
+  },
+  "learn-007": {
+    "seconds": 21,
+    "voice": "Kyoko",
+    "hash": "d5973d07dfc2b4689288007a5429b3778e44accb2e55c1bc3b59325218c921f0",
+    "rate": 160
+  },
+  "learn-008": {
+    "seconds": 20,
+    "voice": "Kyoko",
+    "hash": "d6df2c257786d52cf2cc9733389af5cc9396dd9d01edd150090d059a03d5843c",
+    "rate": 160
+  },
+  "learn-009": {
+    "seconds": 20,
+    "voice": "Kyoko",
+    "hash": "dbce157e4a1c6d43e48fb769fbe2d9fa1e16a600b0a14e077e42ad4de8e9973c",
+    "rate": 160
+  },
+  "learn-010": {
+    "seconds": 22,
+    "voice": "Kyoko",
+    "hash": "538dd9931babf0c09e0b24a165eecef919ef0cb79eb3922c6c8e8e1ec4fe3621",
+    "rate": 160
+  },
+  "learn-011": {
+    "seconds": 19,
+    "voice": "Kyoko",
+    "hash": "5e1fe9e049e18a4af0aa3fcc23454f659e077932e5b529cb758d41b26968b248",
+    "rate": 160
+  },
+  "learn-012": {
+    "seconds": 21,
+    "voice": "Kyoko",
+    "hash": "0319c430259987d7f7b2732d3963cb9fa6d3584787c9ab96786d65ed6f21ff8f",
+    "rate": 160
+  },
+  "learn-013": {
+    "seconds": 21,
+    "voice": "Kyoko",
+    "hash": "cab441c3a1190c7a3124721cc1020d592ab60c314bc0f355ba99a7e2a5581158",
+    "rate": 160
+  },
+  "learn-014": {
+    "seconds": 19,
+    "voice": "Kyoko",
+    "hash": "9c88c786d77ee2282cb6c758066d19dbe312359055f20b3868d9a45a061209ac",
+    "rate": 160
+  },
+  "learn-015": {
+    "seconds": 21,
+    "voice": "Kyoko",
+    "hash": "cb9aec1001cc6527e45b6bdfb7b575fd1b599bd6f62c0e1750e32fc8b8d04650",
+    "rate": 160
+  },
+  "learn-016": {
+    "seconds": 18,
+    "voice": "Kyoko",
+    "hash": "ef12f263f4818ca62871d9e75fff68347445e4da6b8342a9b1396503a1dfd750",
+    "rate": 160
+  },
+  "learn-017": {
+    "seconds": 18,
+    "voice": "Kyoko",
+    "hash": "453f8cf790708b0b6ad4fa7bc52f5e808f10e6fabca6777d1df4c5f0cd0576bd",
+    "rate": 160
+  },
+  "learn-018": {
+    "seconds": 21,
+    "voice": "Kyoko",
+    "hash": "de77e21f1728d29d95d11ec454817c597223972518fcefc3d3d5ce212ef91f2d",
+    "rate": 160
+  },
+  "learn-019": {
+    "seconds": 20,
+    "voice": "Kyoko",
+    "hash": "2f81e13aaa36c1fbc168d764a34ada527344afe313405f409bfa26f56c9ff98c",
+    "rate": 175
+  },
+  "learn-020": {
+    "seconds": 21,
+    "voice": "Kyoko",
+    "hash": "2edb26424c3329ed36957afadb25998827a9e67cc69cf59125eb2361f94ff2e6",
+    "rate": 175
+  },
+  "learn-021": {
+    "seconds": 19,
+    "voice": "Kyoko",
+    "hash": "fe1c1e2b463b7fc4269dd05cb4e93f5d827777501cb7f42138d49b9b6d96952b",
+    "rate": 175
+  },
+  "learn-022": {
+    "seconds": 24,
+    "voice": "Kyoko",
+    "hash": "79a3d64ff02e97812d9377d967437ba0af84b54dae830f8cfe0e8540984772c6",
+    "rate": 175
+  },
+  "learn-023": {
+    "seconds": 28,
+    "voice": "Kyoko",
+    "hash": "7c2d32d5d07b286fe59f70639d51b535dd74484856e355bde55289156964359d",
+    "rate": 175
+  },
+  "learn-024": {
+    "seconds": 23,
+    "voice": "Kyoko",
+    "hash": "4d128a05814fb85d78ff1ef6a76ee4461fadb78febb806c87bd74ac7778fa836",
+    "rate": 175
+  },
+  "learn-025": {
+    "seconds": 22,
+    "voice": "Kyoko",
+    "hash": "4c5ca9511fb74f9fa31e1a7b90e21baa20a11d7151d32306b22b7c85fe98a9a4",
+    "rate": 175
+  },
+  "learn-026": {
+    "seconds": 22,
+    "voice": "Kyoko",
+    "hash": "7741c81bdecc7a0f2062e51ca17a31caaacdb7044a9051ba0b74918e235c9b0a",
+    "rate": 175
+  },
+  "learn-027": {
+    "seconds": 25,
+    "voice": "Kyoko",
+    "hash": "c2a631bcbaeb42649d75c4a98f263da4e500f82aec8bad7e42b73b013fb14eb1",
+    "rate": 175
+  },
+  "learn-028": {
+    "seconds": 26,
+    "voice": "Kyoko",
+    "hash": "ed7392cc6c798794f53a499c672e94fd5edb9033d82cfa540026495a776065fb",
+    "rate": 175
+  },
+  "learn-029": {
+    "seconds": 23,
+    "voice": "Kyoko",
+    "hash": "554ee138845bdc5315279914d86fb620e9e94b94b2bae0e7b6836299e60018e3",
+    "rate": 175
+  },
+  "learn-030": {
+    "seconds": 23,
+    "voice": "Kyoko",
+    "hash": "f57f9dfc58c934a1f65c5f404526ddb581737b9d7e6763a8f933ae362d988183",
+    "rate": 175
+  },
+  "learn-031": {
+    "seconds": 23,
+    "voice": "Kyoko",
+    "hash": "1f8348ca4a1d87d301d0867949b5f6c61063a6ca9f0fb1450c56a508f18576b4",
+    "rate": 175
+  },
+  "learn-032": {
+    "seconds": 24,
+    "voice": "Kyoko",
+    "hash": "853c0e6456a97497f405d88f084a118078a11e0423bf10fcd9f6b44915b3762e",
+    "rate": 175
+  },
+  "learn-033": {
+    "seconds": 24,
+    "voice": "Kyoko",
+    "hash": "c4a01ab55c8e085500e3c069bc7d6221fa57e8f9662cfcaf3d29d8f4b164e7fc",
+    "rate": 175
+  },
+  "learn-034": {
+    "seconds": 23,
+    "voice": "Kyoko",
+    "hash": "1ddc85222f737b4f9786bb0a5e5c00bf5fd97125026b12be296f61450397d9dd",
+    "rate": 175
+  },
+  "learn-035": {
+    "seconds": 23,
+    "voice": "Kyoko",
+    "hash": "3319389cb5c3598b9a8df63d953853bcdc89d43e59fd1523a9ed4f551845de83",
+    "rate": 175
+  },
+  "learn-036": {
+    "seconds": 24,
+    "voice": "Kyoko",
+    "hash": "19def286f9f46da0ac9b057660ea6bd11c1aa7fd0029919bb6616273bb918c56",
+    "rate": 175
+  },
+  "learn-037": {
+    "seconds": 25,
+    "voice": "Kyoko",
+    "hash": "2f5915d998b56d5c05dedabf6481bc802f7e65cba680152ea1abdac8cd04c543",
+    "rate": 175
+  },
+  "learn-038": {
+    "seconds": 27,
+    "voice": "Kyoko",
+    "hash": "58930c55c0ab1ba05699e1c12371aefd3164114433925a39a74df66eb8cb2eed",
+    "rate": 175
+  },
+  "learn-039": {
+    "seconds": 23,
+    "voice": "Kyoko",
+    "hash": "800406e8aef4dbb9220a465755dca3639a6bdd44ae7ce397e70f697fdd19e17d",
+    "rate": 175
+  },
+  "learn-040": {
+    "seconds": 23,
+    "voice": "Kyoko",
+    "hash": "fc15d22f119d4d615b233449525d2f1c6de16e1988022223e11f15bdc55c9d87",
+    "rate": 175
+  },
+  "learn-041": {
+    "seconds": 26,
+    "voice": "Kyoko",
+    "hash": "98f73bca89649e73c453ee8b7caaff1a7b765ee3495133e5e9d216dcf33776c5",
+    "rate": 175
+  },
+  "learn-042": {
+    "seconds": 24,
+    "voice": "Kyoko",
+    "hash": "d394df9e72b880584ecd575db50f8f495cdd0b18ff8651a6c49682eaeb9411e6",
+    "rate": 175
+  },
+  "learn-043": {
+    "seconds": 27,
+    "voice": "Kyoko",
+    "hash": "99c272d64f6b1e6752b5076027c3d89718cfa97a3c7aa2b272acddd8ab3df922",
+    "rate": 190
+  },
+  "learn-044": {
+    "seconds": 26,
+    "voice": "Kyoko",
+    "hash": "1c44c05defdff04cd4c81e81ebbf0a83c62f73a7ec589bc0989e420c65340490",
+    "rate": 190
+  },
+  "learn-045": {
+    "seconds": 22,
+    "voice": "Kyoko",
+    "hash": "5efaae194c0f142e8cb8b95d841c82ea2ceb846f9caa4b3d9a9a10ae8a27f86d",
+    "rate": 190
+  },
+  "learn-046": {
+    "seconds": 25,
+    "voice": "Kyoko",
+    "hash": "5e66c5edf1110c40202410a39bd3df2d4159fece4a7ecca5a14c2375cc6a9f4d",
+    "rate": 190
+  },
+  "learn-047": {
+    "seconds": 23,
+    "voice": "Kyoko",
+    "hash": "4332333c38d40d17f1e8243e920e1e2f0dde15d4333eaaa87a379b8a8832b7fb",
+    "rate": 190
+  },
+  "learn-048": {
+    "seconds": 25,
+    "voice": "Kyoko",
+    "hash": "12b337f827b4a1de2a4e8bb2049b9963e35b1eb03f72091a96235e2db805a0ab",
+    "rate": 190
+  },
+  "learn-049": {
+    "seconds": 28,
+    "voice": "Kyoko",
+    "hash": "87928ea8b44e5d6f4ce93a298d2d6f295694a42811d87879c38bd8f4d1250e63",
+    "rate": 190
+  },
+  "learn-050": {
+    "seconds": 24,
+    "voice": "Kyoko",
+    "hash": "e805c2fe6040b1c8ac3882a7dd2ef8aa0a19176fef0e9391206f5bd2ff432fe7",
+    "rate": 190
+  },
+  "learn-051": {
+    "seconds": 24,
+    "voice": "Kyoko",
+    "hash": "976a1189f2151c20f5e242bfc732bba8e2548466b1b7c6783b35bf5b5f73eee3",
+    "rate": 190
+  },
+  "learn-052": {
+    "seconds": 27,
+    "voice": "Kyoko",
+    "hash": "95fb897a52b062c5125ad3ca346bda26cc7d92c1588af07c0cb8fbf9f36b2961",
+    "rate": 190
+  },
+  "learn-053": {
+    "seconds": 28,
+    "voice": "Kyoko",
+    "hash": "e742cedcf86958999da2802be06d97bcf114dd5adba51c00a17e0c3c313a61ae",
+    "rate": 190
+  },
+  "learn-054": {
+    "seconds": 30,
+    "voice": "Kyoko",
+    "hash": "0de65ea5f54ae9fc63065e1a3ce3ab63b085ff5de04c214deff33794f843100a",
+    "rate": 190
+  },
+  "learn-055": {
+    "seconds": 26,
+    "voice": "Kyoko",
+    "hash": "fce3d478b3e6caffc75ea04abdab8eb887b8df07f2daab66c649b1e4cb664b90",
+    "rate": 190
+  },
+  "learn-056": {
+    "seconds": 24,
+    "voice": "Kyoko",
+    "hash": "aa68f1af9e643174f198e3fcec5d68e1a9543a6cd82bab47940bd16702e13ac7",
+    "rate": 190
+  },
+  "learn-057": {
+    "seconds": 28,
+    "voice": "Kyoko",
+    "hash": "d25421d878b9ceb1c2a7ccf5f5c042cb2b2ec48d9cc22f26ca1c34d5d8d4995c",
+    "rate": 190
+  },
+  "learn-058": {
+    "seconds": 25,
+    "voice": "Kyoko",
+    "hash": "921a55b8b1ac0e295a69cb39c069740f6f7b40f57058f2526c165d897d8ba884",
+    "rate": 190
+  },
+  "learn-059": {
+    "seconds": 23,
+    "voice": "Kyoko",
+    "hash": "e4bab8b931124494c1a720c29f71c8dcffc1638be07eadebf9353065447f5da5",
+    "rate": 190
+  },
+  "learn-060": {
+    "seconds": 24,
+    "voice": "Kyoko",
+    "hash": "cb01f55f8e7bb13165b241abc2ce62b0129948ed79045c172699d6b28e51087e",
+    "rate": 190
+  },
+  "learn-061": {
+    "seconds": 26,
+    "voice": "Kyoko",
+    "hash": "011a372472c86b85c910c8fcccfa7b33b4049e5018d4dc4e36e11f15ea71967f",
+    "rate": 190
+  },
+  "learn-062": {
+    "seconds": 29,
+    "voice": "Kyoko",
+    "hash": "7ddc234003539c82b55b9b7a1d3eaab274ee959faeb110c83cf3e22381413f3c",
+    "rate": 190
+  },
+  "learn-063": {
+    "seconds": 25,
+    "voice": "Kyoko",
+    "hash": "54dd670b1a2c5afcd6cd4efe30ea3a4af37d00d0f4a405b34cf232b28f13a922",
+    "rate": 190
+  },
+  "learn-064": {
+    "seconds": 27,
+    "voice": "Kyoko",
+    "hash": "b69fb68d01d46cfa503e5d07b2ee0f70ff70f63095925c7681cd7c38dfb5a59f",
+    "rate": 190
+  },
+  "learn-065": {
+    "seconds": 41,
+    "voice": "Kyoko",
+    "hash": "b434a6b65394cb0ec737d57a697ee1e9a385a4217e5f45459409c2ffbccb4032",
+    "rate": 190
+  },
+  "learn-066": {
+    "seconds": 35,
+    "voice": "Kyoko",
+    "hash": "e93e7f17d842c63313ec485014e859dc129299609bbacc9dcf5b751668135943",
+    "rate": 190
+  },
+  "learn-067": {
+    "seconds": 42,
+    "voice": "Kyoko",
+    "hash": "a189c50f2e4e941b5bfa1bf00b007576eb572967be9c147cdc38545a048e61e7",
+    "rate": 205
+  },
+  "learn-068": {
+    "seconds": 35,
+    "voice": "Kyoko",
+    "hash": "97802a433d8e03f07443503227bca2b06d43e952222a7be7684b3e1f5e84b91b",
+    "rate": 205
+  },
+  "learn-069": {
+    "seconds": 37,
+    "voice": "Kyoko",
+    "hash": "eac732ae7c34ce45c3276345dfd9c50a9e42d74ab9e905b8ceecfaaccff46afa",
+    "rate": 205
+  },
+  "learn-070": {
+    "seconds": 35,
+    "voice": "Kyoko",
+    "hash": "59bd20e1d6934913867e9ebf030b0dec84a8bb234feab91b446cc916b7a6829b",
+    "rate": 205
+  },
+  "learn-071": {
+    "seconds": 31,
+    "voice": "Kyoko",
+    "hash": "a7ba5e9ef2ab5fa9dd2be4b8b5e7aeb2678ad42b807e8e966686244f774ddc8a",
+    "rate": 205
+  },
+  "learn-072": {
+    "seconds": 32,
+    "voice": "Kyoko",
+    "hash": "a5f62e41b6d606f16e3e722c2fd63c125a5fe8f61d854ef0e81576ebf8f5e4ed",
+    "rate": 205
+  },
+  "learn-073": {
+    "seconds": 32,
+    "voice": "Kyoko",
+    "hash": "b139d38f3e6a8cb7c197c591b577cc994899c6bd778a2f792667c7c6b5634797",
+    "rate": 205
+  },
+  "learn-074": {
+    "seconds": 29,
+    "voice": "Kyoko",
+    "hash": "5ea506da01e26b258dff3e192f22a4611723632ac7b9fcb971acad7d2a6542fa",
+    "rate": 205
+  },
+  "learn-075": {
+    "seconds": 32,
+    "voice": "Kyoko",
+    "hash": "cd1bbbc80a09ec4a864ee2d0b8d525ca40d7c8b325fc3f649796917cf551c8cd",
+    "rate": 205
+  },
+  "learn-076": {
+    "seconds": 31,
+    "voice": "Kyoko",
+    "hash": "489a944dabf0edfa9448f5618c36197257d28f6fcf988c2db6ee2ddfd76e68b3",
+    "rate": 205
+  },
+  "learn-077": {
+    "seconds": 31,
+    "voice": "Kyoko",
+    "hash": "8ecca3df824b43ad91116b2847c251af34ab78e8c834e6969f317fe017aeea18",
+    "rate": 205
+  },
+  "learn-078": {
+    "seconds": 33,
+    "voice": "Kyoko",
+    "hash": "5d041b3e0ee6c1de6de89808120eca1dfaee18254263cc5bb8680e3aa4551eef",
+    "rate": 205
+  },
+  "learn-079": {
+    "seconds": 31,
+    "voice": "Kyoko",
+    "hash": "c17e00f966e7958737e85872f3da8b8c64c1e689d8bd18a4f417eb4c54ded95c",
+    "rate": 205
+  },
+  "learn-080": {
+    "seconds": 31,
+    "voice": "Kyoko",
+    "hash": "5ce7330754f917e48288ceb1483def6ba1873f2fcf0f4274f25af729fb548624",
+    "rate": 205
+  },
+  "learn-081": {
+    "seconds": 28,
+    "voice": "Kyoko",
+    "hash": "49a3a2fb71020129a998cc8036b039a59d94e1502dd7ecd63989c2e9c8b02067",
+    "rate": 205
+  },
+  "learn-082": {
+    "seconds": 27,
+    "voice": "Kyoko",
+    "hash": "ecc19d3f198a188e3e9c35863f364719e10912de4eff5e60299c291cf45c1ad6",
+    "rate": 205
+  },
+  "learn-083": {
+    "seconds": 28,
+    "voice": "Kyoko",
+    "hash": "18fc06b79c970623cf5cd58327d92d9db38cbf3a47918b1c9a6988050225392f",
+    "rate": 205
+  },
+  "learn-084": {
+    "seconds": 33,
+    "voice": "Kyoko",
+    "hash": "6a8df90929cf324b700f185e19707426fc5352707f32d385a9e883d3beda8c8f",
+    "rate": 205
+  },
+  "learn-085": {
+    "seconds": 41,
+    "voice": "Kyoko",
+    "hash": "d321948593fcb13a684317ba29aceda26744f10a278c2f5c614bbd3ec7fdc6d3",
+    "rate": 205
+  },
+  "learn-086": {
+    "seconds": 37,
+    "voice": "Kyoko",
+    "hash": "17d9da833aebacb8fc4daf58378ed718bc2f2edea454292a1101d8f6b2aff8d5",
+    "rate": 205
+  },
+  "learn-087": {
+    "seconds": 37,
+    "voice": "Kyoko",
+    "hash": "89fbb53575a002b132d40c1d5daf2e5984d414ed78ff986f1000de07cfbd1dbb",
+    "rate": 205
+  },
+  "learn-088": {
+    "seconds": 40,
+    "voice": "Kyoko",
+    "hash": "14ccb14ba6eaca9f5f9af781d95122d938dff5a442c785b9a570c18d079f521a",
+    "rate": 205
+  },
+  "learn-089": {
+    "seconds": 38,
+    "voice": "Kyoko",
+    "hash": "d6ad7f3122760f0c2e5a36070e5bec265f632aac55ec2db920ceaf7b66a308c1",
+    "rate": 205
+  },
+  "learn-090": {
+    "seconds": 45,
+    "voice": "Kyoko",
+    "hash": "d040542c47837445d618b75791b5172c068cca969a8c6c0127b0bf939486e697",
+    "rate": 205
+  },
+  "learn-091": {
+    "seconds": 36,
+    "voice": "Kyoko",
+    "hash": "de4fae4adde74bb4b74266e8171dc68b39d173b30bf1c5b90649a85cfb012c3f",
+    "rate": 205
+  },
+  "learn-092": {
+    "seconds": 32,
+    "voice": "Kyoko",
+    "hash": "5b0184985d2cfebe14de6223dd38a2b0a98cddd3d0cc71906a3b26501637fff3",
+    "rate": 205
+  },
+  "learn-093": {
+    "seconds": 34,
+    "voice": "Kyoko",
+    "hash": "b65898845b4e81c3416df1c8bf9cc85dfe7bae49c93ace1a3ec144e63e578b77",
+    "rate": 205
+  },
+  "learn-094": {
+    "seconds": 29,
+    "voice": "Kyoko",
+    "hash": "367594cbaba2d40a9de798bee1a3ff940f6f9c72a139b7f10716d6ceda880936",
+    "rate": 205
+  },
+  "learn-095": {
+    "seconds": 27,
+    "voice": "Kyoko",
+    "hash": "8285500326f53c99e4f05f1ac2fb19e2c54ba7002223e7598f57de8fb4a78d39",
+    "rate": 205
+  },
+  "learn-096": {
+    "seconds": 36,
+    "voice": "Kyoko",
+    "hash": "db9fb8d436fd773288920f46621971790884c483235f4e43ec8dcd8685ecd7f1",
+    "rate": 205
+  },
+  "check-foundation": {
+    "seconds": 29,
+    "voice": "Kyoko",
+    "hash": "152085fb361e44da4c2a1dd2b2b0bb2ee91c3767a0043db523250785c2c5954f",
+    "rate": 160
+  },
+  "check-n3": {
+    "seconds": 41,
+    "voice": "Kyoko",
+    "hash": "a3d50e66621d64d28cec2ebbaa282c9f5ce09b78b6987dbf31e6e449db51e69c",
+    "rate": 175
+  },
+  "check-n2": {
+    "seconds": 55,
+    "voice": "Kyoko",
+    "hash": "4f3802ae4f738302cf41d7158462a799719a336d7e03250374751be01f66adc7",
+    "rate": 190
+  },
+  "check-n1": {
+    "seconds": 83,
+    "voice": "Kyoko",
+    "hash": "ca77615e966f5e1118cb67edffbec57c8319f34562d088a08d7014334a72a5f5",
+    "rate": 205
+  }
+}

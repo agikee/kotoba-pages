@@ -1,0 +1,73 @@
+/* Japanese, translation and kanji notes stay visible with distinct reading levels. */
+#main{--reading-text:20px;--reading-kana:14px;--reading-gloss:13px;--reading-translation:15px}
+.jp-unit{display:inline-block;vertical-align:top;max-width:100%;white-space:normal}
+.jp-sentence{display:block}
+.jp-sentence+.jp-sentence{margin-top:22px}
+.jp-text{color:#263f33;overflow-wrap:anywhere}
+.meaning-control{display:block;text-align:left}
+.meaning-panel{display:block;border:0;background:transparent;padding:0;margin:14px 0 8px;max-width:100%;white-space:normal;text-align:left}
+.meaning-label{display:block;font:500 11px/1.7 var(--font);color:#617368;letter-spacing:.01em;margin-bottom:7px}
+.meaning-translation{display:block;border:0;border-radius:8px;background:#eef4ef;padding:12px 15px;margin:0 0 17px;font:400 var(--reading-translation)/1.9 var(--font);color:#355343;word-break:keep-all;overflow-wrap:anywhere}
+.meaning-translation .meaning-label{margin-bottom:3px;color:#587261}
+.kanji-notes{display:block}
+.kanji-readings{display:block;max-width:100%;font:400 var(--reading-gloss)/2 var(--font)}
+.kanji-reading-pair{display:inline-block;max-width:100%;margin-right:16px;vertical-align:top;line-height:inherit}
+.kanji-reading-pair:last-child{margin-right:0}
+.kanji-head{display:inline;font:inherit;font-family:var(--jp);color:#496354;overflow-wrap:anywhere}
+.kanji-head b{font-weight:600;color:#273f32}
+.kanji-colon{color:#7b8b80}
+.kanji-kana{color:#4c6855}
+.kanji-gloss{display:inline;font:inherit;color:#56645b;word-break:keep-all;overflow-wrap:anywhere}
+.choice-meaning .meaning-control+.meaning-control{margin-top:12px}
+.choice-meaning .meaning-panel{margin:6px 0 8px}
+.formation{flex-wrap:wrap}
+.formation>.jp-unit{white-space:normal;font-size:inherit;color:inherit}
+.kanji-connections .jp-unit{display:inline-block}
+.set-word-heading{align-items:flex-start}
+.set-word-heading h2{flex:1;min-width:0}
+.set-word-heading h2 .meaning-panel{max-width:300px}
+.sequence-reader .page-head{margin-bottom:22px}
+.sequence-reader .page-head h1{font-size:30px;line-height:1.5;letter-spacing:-.04em}
+.sequence-reader .page-head p{font-size:14px;color:#64766b;line-height:1.9}
+.set-step-nav button{font-size:12px;color:#607264;min-height:48px}
+.set-step-nav button>span,.set-step-nav small{color:#687d6a}
+.set-instruction{border-radius:8px;padding:17px 20px;color:#5c715f;font-size:13px}
+.set-instruction b{color:#37563f;font-weight:600}
+.set-instruction p{margin-top:5px}
+.set-passage{padding:0;background:transparent;border:0}
+.set-passage p{margin:0}
+.set-passage p:last-child{margin:0}
+.set-passage .jp-sentence{padding:0;margin:0 0 28px;background:transparent;border:0;border-radius:0;box-shadow:none}
+.set-passage .jp-sentence>.jp-text,.sequence-reader .teaching-example .jp-sentence>.jp-text,.sequence-reader .set-question-context .jp-text,.listening-player details>.jp-sentence>.jp-text{display:block;font-size:var(--reading-text);line-height:1.95;letter-spacing:.015em}
+.set-passage .meaning-panel{margin:7px 0 0}
+.set-next>div{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.set-next>p{text-align:right;color:#657969;font-size:11px}
+.set-next-position,.set-first-step{font-size:11px;color:#728576}
+.set-next-position{margin-left:auto;margin-right:auto;white-space:nowrap}
+.sequence-reader .concept-explanation{color:#53664f}
+.sequence-reader .teaching-example>span,.sequence-reader .word-combination>span{color:#687c61;font-size:11px}
+.sequence-reader .set-word>p{color:#586c52}
+@media(max-width:640px){
+ #main{--reading-text:19px;--reading-kana:14px;--reading-gloss:12px;--reading-translation:14px}
+ .sequence-reader .page-head h1{font-size:26px}
+ .sequence-reader .page-head p{font-size:13px}
+ .set-step-nav button{font-size:11px}
+ .set-instruction{font-size:12px;padding:15px 16px}
+ .set-passage{padding:0}
+ .set-passage .jp-sentence{margin-bottom:24px}
+ .kanji-reading-pair{margin-right:12px}
+ .meaning-panel{margin-top:13px}
+ .meaning-translation{padding:11px 12px;margin-bottom:14px}
+ .meaning-label{font-size:10px}
+ .set-next>div{flex-wrap:wrap;gap:9px}
+ .set-next .button{width:auto;min-height:44px;font-size:11px;padding:12px 13px}
+ .set-next-position{font-size:10px}
+ .set-next>p{font-size:10px}
+ .set-word-heading h2{width:100%}
+ .set-word-heading h2 .meaning-panel{max-width:none}
+}
+@media(max-width:350px){
+ .sidebar nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px}
+ .sidebar .nav-item{padding-left:3px;padding-right:3px;gap:3px;font-size:10px;justify-content:center;white-space:nowrap}
+ .sidebar .nav-item>.icon{display:none}
+}

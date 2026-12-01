@@ -1,0 +1,46 @@
+import {catalogExplanationNotes} from './catalog-prose.mjs?v=reading-kana-1';
+import {normalizeJapanese} from './language.mjs?v=reading-kana-1';
+import {catalogCounts,catalogLevels,catalogTagLabels,catalogTagsFor,catalogPage,getCatalogEntry} from './catalog-model.mjs?v=reading-kana-1';
+const esc=text=>String(text).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const label=type=>type==='words'?'한자·단어':'문법';
+function explanation(text){
+ const notes=catalogExplanationNotes(text);
+ return `${esc(normalizeJapanese(text))}${notes.length?`<span class="catalog-prose-notes">${notes.map(n=>`<span><span lang="ja">${esc(n.term)}${n.reading!==n.term?`: ${esc(n.reading)}`:''}</span> · ${esc(n.meaning)}</span>`).join(' ')}</span>`:''}`;
+}
+
+const bookmarkIcon='<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>';
+const topicTags=item=>item.tags.map(tag=>`<span class="catalog-topic">#${esc(catalogTagLabels[tag])}</span>`).join('');
+function bookmarkButton(item,c,{text=false}={}){
+ const saved=!!c.bookmarks?.[item.id],action=saved?'책갈피 해제':'책갈피 추가';
+ return `<button class="catalog-bookmark ${text?'with-label':''}" data-action="catalog-bookmark" data-id="${item.id}" aria-pressed="${saved}" aria-label="${esc(item.title)} ${action}" title="${action}">${bookmarkIcon}${text?`<span>${saved?'이 위치에 책갈피':'여기에 책갈피'}</span>`:''}</button>`;
+}
+export function catalogResults(state,h){
+ const c=state.catalog,result=catalogPage(c),bookmarks=c.type==='bookmarks';
+ const noBookmarks=bookmarks&&!Object.keys(c.bookmarks||{}).length;
+ const emptyTitle=noBookmarks?'아직 책갈피가 없어요.':c.status==='new'&&!c.query&&!bookmarks&&(!c.tag||c.tag==='all')?'이 범위의 항목을 모두 익혔어요.':'조건에 맞는 항목이 없어요.';
+ return `<div class="catalog-result-head"><p role="status" aria-live="polite">${result.total}개${c.query?' · 검색 결과':''}</p><span>기초 → N1 · 쉬운 순</span></div>${result.total?`
+ <ul class="catalog-list" aria-label="${bookmarks?'책갈피':label(c.type)} 학습 목록">${result.items.map(item=>`<li>
+  <button class="catalog-row" data-action="${bookmarks?'catalog-resume':'catalog-open'}" data-id="${item.id}"><span class="catalog-row-copy"><span class="catalog-row-title"><strong lang="ja">${esc(item.title)}</strong>${item.reading!==item.title?`<span lang="ja">${esc(item.reading)}</span>`:''}</span><span class="catalog-row-meaning">${esc(item.meaning)}</span></span><span class="catalog-row-meta"><span class="catalog-difficulty">${item.difficulty}</span>${topicTags(item)}${bookmarks?'<span class="catalog-resume-hint">이어서 읽기</span>':''}${c.known[item.id]?'<span class="catalog-known">✓ 익힘</span>':''}</span></button>
+  ${bookmarkButton(item,c)}
+ </li>`).join('')}</ul>
+ <nav class="catalog-pagination" aria-label="학습 목록 페이지"><button class="button secondary" data-action="catalog-page" data-page="${result.page-1}" ${result.page===0?'disabled':''}>이전</button><span>${result.page+1} / ${result.pages}</span><button class="button secondary" data-action="catalog-page" data-page="${result.page+1}" ${result.page===result.pages-1?'disabled':''}>다음</button></nav>`:`
+ <div class="catalog-empty"><h2>${emptyTitle}</h2><p>${noBookmarks?'멈춘 위치에 책갈피를 남기면 거기서부터 이어 읽을 수 있어요.':'검색어나 필터를 바꿔 보세요.'}</p><button class="button secondary" data-action="${noBookmarks?'catalog-type':'catalog-clear'}" ${noBookmarks?'data-type="words"':''}>${noBookmarks?'한자·단어 보기':bookmarks?'모든 책갈피 보기':'전체 목록 보기'}</button></div>`}`;
+}
+export function catalogScreen(state,h){
+ const c=state.catalog,last=getCatalogEntry(c.lastItem),saved=Object.keys(c.bookmarks||{}).length;
+ return `<div class="catalog-page"><header class="catalog-heading"><h1 tabindex="-1">한자와 문법 모아보기</h1>${last?`<button class="text-button catalog-resume" data-action="catalog-resume" data-id="${last.id}">최근 항목 이어읽기 ${h.icon('arrow')}</button>`:''}</header>
+ <div class="catalog-tabs" role="group" aria-label="학습 종류">${['words','grammar','bookmarks'].map(type=>`<button data-action="catalog-type" data-type="${type}" aria-pressed="${c.type===type}">${type==='bookmarks'?bookmarkIcon+' 책갈피':label(type)} <span>${type==='bookmarks'?saved:catalogCounts[type]}</span></button>`).join('')}</div>
+ <div class="catalog-toolbar"><form class="catalog-search" role="search"><label class="sr-only" for="catalog-query">한자·히라가나·한국어 뜻 검색</label><input id="catalog-query" name="catalog-query" type="search" placeholder="한자 · 읽는 법 · 뜻 검색" value="${esc(c.query)}" maxlength="120" autocomplete="off"><button class="sr-only" type="submit">찾기</button></form>
+ <div class="catalog-filters"><label><span class="sr-only">코스 수준</span><select id="catalog-phase" aria-label="코스 수준">${['all','0','1','2','3'].map(phase=>`<option value="${phase}" ${c.phase===phase?'selected':''}>${phase==='all'?'모든 수준':catalogLevels[Number(phase)]}</option>`).join('')}</select></label>
+ <label><span class="sr-only">학습 태그</span><select id="catalog-tag" aria-label="학습 태그"><option value="all" ${!c.tag||c.tag==='all'?'selected':''}>모든 태그</option>${catalogTagsFor(c.type).map(([tag,title])=>`<option value="${tag}" ${c.tag===tag?'selected':''}>${title}</option>`).join('')}</select></label>
+ <label><span class="sr-only">익힘 상태</span><select id="catalog-status" aria-label="익힘 상태"><option value="all" ${c.status==='all'?'selected':''}>전체 항목</option><option value="new" ${c.status==='new'?'selected':''}>아직 안 익힌 항목</option><option value="known" ${c.status==='known'?'selected':''}>익힌 항목</option></select></label></div></div>
+ <section id="catalog-results" aria-label="모아보기 결과">${catalogResults(state,h)}</section><details class="catalog-footnote"><summary>목록과 저장 안내</summary><p>코스의 학습 항목과 일상·업무에 필요한 핵심 보충 항목을 모았어요. 기초 1·2 → N3 기본·응용 → N2 기본·응용 → N1 기본·심화 순서로 배워요. 단어는 익숙한 생활 어휘에서 추상적인 문어 어휘로, 문법은 기본 형태에서 복잡한 표현으로 이어져요. 수준과 순서는 학습을 위한 편집 기준이며 공식 JLPT 분류가 아니에요.</p><p>이 목록은 N1까지의 학습을 돕는 핵심 보충 자료이며 시험 전체 범위의 완성 목록은 아니에요. 처음 보는 글·음성의 이해와 시간 안에 문제를 푸는 연습도 함께 해 주세요. <a href="https://www.jlpt.jp/e/about/levelsummary.html" target="_blank" rel="noopener noreferrer">JLPT 공식 수준 안내</a></p><p>책갈피를 열면 해당 단어·문법 목록의 다음 항목으로 계속 이어져요. 책갈피와 익힘 표시는 코스 진도와 별도로 같은 브라우저·같은 주소에 저장돼요. 다른 기기로 자동 동기화되지 않아요.</p></details></div>`;
+}
+export function catalogDetail(state,h,trail=[]){
+ const item=getCatalogEntry(state.catalog.lastItem);
+ if(!item)return catalogScreen(state,h);
+ const {rich,icon}=h,g=item.content,isWord=item.type==='words',known=!!state.catalog.known[item.id];
+ const index=trail.indexOf(item.id),previous=getCatalogEntry(trail[index-1]),next=getCatalogEntry(trail[index+1]);
+ const example=(text,i)=>`<div class="catalog-example"><h2>예문${isWord?'':' '+(i+1)}</h2><div>${rich(text,item.id+'-example-'+i)}</div></div>`;
+ return `<div class="sequence-reader catalog-reader"><header class="study-header"><div><button class="text-button" data-action="nav" data-view="catalog">${icon('back')} 모아보기</button><span>${label(item.type)} · ${item.difficulty}</span></div></header><section class="catalog-entry-heading"><div class="catalog-entry-title"><h1 tabindex="-1" lang="ja">${esc(item.title)}</h1>${item.reading!==item.title?`<span class="catalog-entry-reading" lang="ja">${esc(item.reading)}</span>`:''}</div><p class="catalog-entry-meaning">${esc(item.meaning)}</p><div class="catalog-entry-tags" aria-label="학습 태그">${topicTags(item)}</div><div class="catalog-entry-actions"><button class="catalog-mark" data-action="catalog-known" data-id="${item.id}" aria-pressed="${known}">${known?icon('check')+' 익혔어요':'익혔어요 표시'}</button>${bookmarkButton(item,state.catalog,{text:true})}</div></section><section class="study-content catalog-entry-content" aria-label="설명과 예문">${isWord?`<div class="catalog-explanation"><h2>어떻게 쓰나요?</h2><p>${explanation(g.usage)}</p></div><div class="catalog-combination"><h2>함께 쓰는 말</h2><div>${rich(g.combination,item.id+'-combination')}</div></div>${example(g.example,0)}`:`<div class="catalog-formation"><h2>형태</h2><div>${explanation(g.form)}</div></div><div class="catalog-explanation"><h2>어떻게 쓰나요?</h2><ul>${g.notes.map((note,i)=>`<li>${explanation(note)}</li>`).join('')}</ul></div>${g.examples.map(example).join('')}<div class="catalog-comparison"><h2>비교해서 기억하기</h2><div>${rich(g.contrast,item.id+'-contrast')}</div><p>${explanation(g.contrastNote)}</p></div>`}</section><div class="catalog-source">${item.supplement?`<span class="catalog-supplement">핵심 보충 · ${esc(item.topic)}</span>`:''}${item.sources.map(source=>`<button class="text-button" data-action="catalog-source" data-id="${item.id}" data-set="${source.setId}">세트 ${String(source.number).padStart(2,'0')}에서 보기 ${icon('arrow')}</button>`).join('')}</div><nav class="study-footer" aria-label="모아보기 항목 이동">${previous?`<button class="button secondary" data-action="catalog-next" data-id="${previous.id}">이전 항목</button>`:'<button class="button secondary" data-action="nav" data-view="catalog">목록</button>'}<span class="catalog-position">${index>=0?`${label(item.type)} ${index+1} / ${trail.length}`:''}</span>${next?`<button class="button primary" data-action="catalog-next" data-id="${next.id}">다음 항목 ${icon('arrow')}</button>`:'<button class="button primary" data-action="nav" data-view="catalog">목록으로</button>'}</nav></div>`;
+}
